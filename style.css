@@ -1,7 +1,6 @@
 body {
   font-family: "Roboto", sans-serif;
   display: flex;
-  flex-direction: column;
   margin: 0
 }
 
@@ -20,4 +19,11 @@ body {
 
 ul {
   list-style-type: none;
+  display: flex;
+}
+
+.left, .right {
+  display: flex;
+  align-items: center;
+  gap: 16px;
 }
