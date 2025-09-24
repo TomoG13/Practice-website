@@ -1,17 +1,23 @@
 body {
   font-family: "Roboto", sans-serif;
   display: flex;
-  flex-direction: row;
+  flex-direction: column;
+  margin: 0
 }
 
 .header {
-   background-color: #1f2937; 
-   font-size: 24px;
-   color: #f9faf8
-   }
+  background-color: #1f2937;
+  font-size: 24px;
+  color: #f9faf8;
+  padding: 0 16px;
+}
 
 .header-links {
-    background-color: #1f2937;
-    font-size: 18px;
-    color: #e5e7eb
+  background-color: #1f2937;
+  font-size: 18px;
+  color: #e5e7eb;
+}
+
+ul {
+  list-style-type: none;
 }
