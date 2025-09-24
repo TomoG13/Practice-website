@@ -1,3 +1,17 @@
 body {
   font-family: "Roboto", sans-serif;
+  display: flex;
+  flex-direction: row;
+}
+
+.header {
+   background-color: #1f2937; 
+   font-size: 24px;
+   color: #f9faf8
+   }
+
+.header-links {
+    background-color: #1f2937;
+    font-size: 18px;
+    color: #e5e7eb
 }
