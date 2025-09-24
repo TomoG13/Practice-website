@@ -9,9 +9,15 @@ body {
   background-color: #1f2937;
   font-size: 24px;
   color: #f9faf8;
-  padding: 8px 200px;
+  padding: 0 200px;
   display: flex;
   justify-content: space-between;
+
+}
+
+h1 {
+    display: flex;
+    align-self: flex-start;
 }
 
 .header-links {
@@ -24,8 +30,9 @@ body {
 ul {
   list-style-type: none;
   display: flex;
-  padding: 28px;
+  padding: 32px;
   gap: 16px;
+  justify-content: flex-end;
 }
 
 .left,
@@ -34,3 +41,4 @@ ul {
   align-items: center;
   gap: 16px;
 }
+
