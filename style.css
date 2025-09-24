@@ -8,7 +8,9 @@ body {
   background-color: #1f2937;
   font-size: 24px;
   color: #f9faf8;
-  padding: 0 16px;
+  padding: 8px;
+  display: flex;
+  justify-content: space-between;
 }
 
 .header-links {
@@ -20,6 +22,9 @@ body {
 ul {
   list-style-type: none;
   display: flex;
+  margin: 0;
+  padding: 0;
+  gap: 16px;
 }
 
 .left, .right {
