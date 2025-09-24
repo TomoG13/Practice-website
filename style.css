@@ -9,7 +9,6 @@ body {
   background-color: #1f2937;
   font-size: 24px;
   color: #f9faf8;
-  padding: 0 200px;
   display: flex;
   justify-content: space-between;
 
@@ -38,7 +37,25 @@ ul {
 .left,
 .right {
   display: flex;
-  align-items: center;
   gap: 16px;
+}
+
+.left {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  padding-left: 200px;
+}
+
+.container {
+    display: flex;
+    justify-content: flex-start;
+    flex-direction: column;
+}
+
+h2{
+    margin: 0;
+    padding: 0;
+    text-align: left;
 }
 
